@@ -1,0 +1,11 @@
+<svg width="200" height="60" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DF8908" />
+      <stop offset="100%" stop-color="#B415FF" />
+    </linearGradient>
+  </defs>
+  <text x="10" y="45" font-size="40" font-weight="bold" fill="url(#gradient)" font-family="Arial, sans-serif">
+    SJSP
+  </text>
+</svg>
